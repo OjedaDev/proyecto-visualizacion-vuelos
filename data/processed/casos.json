@@ -1,0 +1,203 @@
+{
+ "A": {
+  "title": "Acierto: retraso anticipado",
+  "date": "2023-12-18",
+  "carrier": "B6",
+  "origin": "JFK",
+  "dest": "RDU",
+  "hour": 17,
+  "dep_delay": 76.0,
+  "y": 1,
+  "p": 0.8744777736701206,
+  "p_check": 0.8744777736701205,
+  "thr": 0.3090919927554749,
+  "top": [
+   [
+    "% retrasados previos (mismo aerop.) = 55%",
+    1.1346393562590507
+   ],
+   [
+    "Aerol\u00ednea = B6",
+    0.5289801893773862
+   ],
+   [
+    "% retrasados previos (NYC) = 41%",
+    0.3242547039571551
+   ],
+   [
+    "Presi\u00f3n (mb) = 984",
+    0.261510426530708
+   ],
+   [
+    "Precipitaci\u00f3n (in/h) = 0.02",
+    0.20123542493933608
+   ],
+   [
+    "Visibilidad (mi) = 2",
+    0.1978717631381889
+   ],
+   [
+    "Hora programada = 17 h",
+    0.18328258336387696
+   ],
+   [
+    "otras 11 variables",
+    0.4823652432147763
+   ]
+  ],
+  "row": {
+   "sched_hour": 17.0,
+   "dow": 0.0,
+   "distance": 427.0,
+   "vuelos_hora_origen": 19.0,
+   "vuelos_dia_origen": 326.0,
+   "tasa_retraso_previa_origen": 0.5531914893617021,
+   "tasa_retraso_previa_nyc": 0.4076923076923077,
+   "wind_speed": 23.0156,
+   "visib": 1.5,
+   "precip": 0.02,
+   "temp": 51.0,
+   "humid": 100.0,
+   "pressure": 983.6,
+   "plane_age": 15.0,
+   "seats": 20.0,
+   "carrier": "B6",
+   "origin": "JFK",
+   "dest": "RDU"
+  }
+ },
+ "B": {
+  "title": "Error: retraso grave no detectado",
+  "date": "2023-10-05",
+  "carrier": "YX",
+  "origin": "LGA",
+  "dest": "ALB",
+  "hour": 10,
+  "dep_delay": 136.0,
+  "y": 1,
+  "p": 0.07214672008832766,
+  "p_check": 0.07214672008832743,
+  "thr": 0.3090919927554749,
+  "top": [
+   [
+    "Aerol\u00ednea = YX",
+    -0.5303913355487315
+   ],
+   [
+    "% retrasados previos (mismo aerop.) = 9%",
+    -0.2558824528809842
+   ],
+   [
+    "% retrasados previos (NYC) = 10%",
+    -0.2481911254684365
+   ],
+   [
+    "Humedad (%) = 84",
+    0.1586160953991119
+   ],
+   [
+    "Hora programada = 10 h",
+    -0.10174229414604025
+   ],
+   [
+    "Presi\u00f3n (mb) = 1024",
+    -0.08337493186668696
+   ],
+   [
+    "Tasa hist. destino = ALB",
+    -0.07844657197297998
+   ],
+   [
+    "otras 11 variables",
+    -0.041763517883658646
+   ]
+  ],
+  "row": {
+   "sched_hour": 10.0,
+   "dow": 3.0,
+   "distance": 136.0,
+   "vuelos_hora_origen": 26.0,
+   "vuelos_dia_origen": 488.0,
+   "tasa_retraso_previa_origen": 0.09259259259259259,
+   "tasa_retraso_previa_nyc": 0.09740259740259741,
+   "wind_speed": 2.30156,
+   "visib": 10.0,
+   "precip": 0.0,
+   "temp": 64.0,
+   "humid": 83.78,
+   "pressure": 1024.1,
+   "plane_age": 15.0,
+   "seats": 80.0,
+   "carrier": "YX",
+   "origin": "LGA",
+   "dest": "ALB"
+  }
+ },
+ "C": {
+  "title": "Falsa alarma: alerta que no se cumpli\u00f3",
+  "date": "2023-10-07",
+  "carrier": "DL",
+  "origin": "JFK",
+  "dest": "FLL",
+  "hour": 20,
+  "dep_delay": -2.0,
+  "y": 0,
+  "p": 0.6464080506128982,
+  "p_check": 0.6464080506128983,
+  "thr": 0.3090919927554749,
+  "top": [
+   [
+    "% retrasados previos (mismo aerop.) = 66%",
+    1.0729983156361191
+   ],
+   [
+    "Hora programada = 20 h",
+    0.26595600747389275
+   ],
+   [
+    "% retrasados previos (NYC) = 31%",
+    0.1983900913799224
+   ],
+   [
+    "Tasa hist. destino = FLL",
+    0.18368417165766615
+   ],
+   [
+    "Asientos = 199",
+    0.09214105103998758
+   ],
+   [
+    "Distancia (mi) = 1069",
+    0.07312690596617372
+   ],
+   [
+    "Humedad (%) = 81",
+    0.046603395958119395
+   ],
+   [
+    "otras 11 variables",
+    0.04338311743017523
+   ]
+  ],
+  "row": {
+   "sched_hour": 20.0,
+   "dow": 5.0,
+   "distance": 1069.0,
+   "vuelos_hora_origen": 20.0,
+   "vuelos_dia_origen": 341.0,
+   "tasa_retraso_previa_origen": 0.6571428571428571,
+   "tasa_retraso_previa_nyc": 0.30612244897959184,
+   "wind_speed": 12.658579999999999,
+   "visib": 10.0,
+   "precip": 0.0001,
+   "temp": 61.0,
+   "humid": 80.61,
+   "pressure": 1003.7,
+   "plane_age": 4.0,
+   "seats": 199.0,
+   "carrier": "DL",
+   "origin": "JFK",
+   "dest": "FLL"
+  }
+ }
+}
